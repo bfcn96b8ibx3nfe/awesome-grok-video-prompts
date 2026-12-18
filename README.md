@@ -34,7 +34,7 @@ Grok Video is Grok video generation with fast iteration.
 
 - **140** prompts in this collection
 - **7** Category
-- Last updated: 2026-12-17
+- Last updated: 2026-12-18
 - apimart.ai/model/grok-video
 
 ## Browse by Category
